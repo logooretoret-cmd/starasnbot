@@ -15,6 +15,10 @@
 
 ## 🚀 Fitur Unggulan
 
+
+https://github.com/user-attachments/assets/ed5ac608-33e6-43e1-bf0b-b9d771561fc3
+
+
 | Fitur | Keterangan |
 |---|---|
 | **Single Akun** | Presensi masuk, pulang, atau auto untuk satu akun (bisa dengan atau tanpa headless). |
